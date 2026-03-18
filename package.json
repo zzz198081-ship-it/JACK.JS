@@ -1,0 +1,16 @@
+{
+  "name": "jack.js",
+  "version": "1.0.0",
+  "description": "Telegram Auto Bet Bot",
+  "main": "JACK.JS",
+  "scripts": {
+    "start": "node JACK.JS"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.7",
+    "canvas": "^2.11.2",
+    "socks-proxy-agent": "^8.0.2",
+    "puppeteer": "^21.0.0"
+  }
+}
